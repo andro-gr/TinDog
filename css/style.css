@@ -1,0 +1,247 @@
+.gradient-background {
+  background: linear-gradient(120deg, #8C00FF, #FFC400, #FF3F7F);
+  background-size: 180% 180%;
+  animation: gradient-animation 14s ease infinite;
+}
+
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.icon-square {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.75rem;
+}
+
+.profile-img {
+  height: 100px;
+  border-radius: 50%;
+}
+
+/* Estilo-base */
+.btn-custom {
+    padding: 8px 24px;
+    
+
+    border: 1px solid transparent;
+    border-radius: 10px;
+
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+/* Download */
+.btn-download {
+    color: white;
+    background-color: transparent;
+    border-color: white;
+}
+
+.btn-download:hover {
+    color: #171717;
+    background-color: white;
+}
+
+.btn-custom {
+    /* Variáveis personalizáveis */
+    --btn-color: white;
+    --btn-bg: transparent;
+    --btn-border-color: white;
+
+    --btn-hover-color: #171717;
+    --btn-hover-bg: white;
+    --btn-hover-border-color: white;
+
+    /* Aplicação das variáveis */
+    padding: 8px 24px;
+
+    color: var(--btn-color);
+    background-color: var(--btn-bg);
+
+    border: 1px solid var(--btn-border-color);
+    border-radius: 10px;
+
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-custom:hover {
+    color: var(--btn-hover-color);
+    background-color: var(--btn-hover-bg);
+    border-color: var(--btn-hover-border-color);
+}
+
+.btn-apple {
+    --btn-bg: #ffffff;
+    --btn-border-color: #ffffff;
+    --btn-color: #000000;
+
+    --btn-hover-bg: #d1d1d1;
+    --btn-hover-border-color: #d1d1d1;
+    --btn-hover-color: #000000;
+}
+
+/* TESTIMONIAL */
+
+#testimonial {
+  background-color: #f8f9fa;
+}
+
+/* Grid principal */
+.testimonial-grid {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: auto auto auto;
+
+  gap: 8px;
+
+  padding-top: 20px;
+  padding-bottom: 40px;
+}
+
+/* Depoimento */
+.testimonial-quote {
+  grid-column: 1 / -1;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+
+  text-align: center;
+}
+
+.testimonial-quote h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+/* Perfil */
+.testimonial-profile {
+  grid-column: 1 / -1;
+
+  justify-self: center;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding: 10px;
+}
+
+.profile-img {
+  width: 100px;
+  height: 100px;
+
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.testimonial-profile p {
+  margin-top: 8px;
+  color: gray;
+}
+
+/* Companies */
+.testimonial-companies {
+  grid-column: 1 / -1;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 8px;
+  padding: 0 8%;
+}
+
+.company {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  min-height: 100px;
+  padding: 15px;
+}
+
+.company img {
+  max-width: 100%;
+  max-height: 50px;
+
+  object-fit: contain;
+}
+
+:root {
+  --pricing-class-width: 1400px;
+}
+
+.pricing-class {
+  width: min(70%, var(--pricing-class-width));
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-inline: auto;
+}
+
+/* ===========================
+   Responsive Design Section
+   =========================== */
+
+@media (max-width: 768px) {
+  .testimonial-companies {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .pricing-class-a {
+    --pricing-class-a-width: 768px;
+  }
+}
+
+@media (max-width: 480px) {
+  .testimonial-companies {
+    grid-template-columns: 1fr;
+  }
+
+  .pricing-class-a {
+    display: block;
+    --pricing-class-a-width: 480px;
+  }
+}
+
+#footer {
+  font-weight: 500;
+  color: #000000; 
+}
+
+#footer h5 {
+  font-weight: 650;
+  font-size: larger;
+}
+
+/* Espaçamento entre as seções */
+
+
+/* Features */
+#features {
+  padding-top: 2rem;
+  padding-bottom: 0;
+}
+
+/* Testimonial */
+#testimonial {
+  padding-block: 2rem;
+}
+
+/* Pricing */
+#pricing {
+  padding-block: 2rem;
+}
